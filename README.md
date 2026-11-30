@@ -251,8 +251,7 @@ The complete set of 19 figures with descriptions is in **[Screenshots_Sari-Sari-
 4. **In-app alerts only:** Low-stock warnings and utang balances appear only inside the program, with no SMS or email notifications.
 5. **Basic user authentication:** Simple Owner/Cashier login with no password recovery or multi-factor authentication. Passwords are stored as plain text in `data/users.csv`.
 6. **Console interface only:** There is no graphical user interface.
-7. **No best-selling products report or utang payment history:** Reports show totals and transactions, but not the top-selling items. Utang payments update the balance but are not kept as a separate history.
-8. **Windows-only `.exe`:** The packaged build runs on 64-bit Windows. Other systems must run from source.
+7. **Windows-only `.exe`:** The packaged build runs on 64-bit Windows. Other systems must run from source.
 
 ---
 
